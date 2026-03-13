@@ -1,0 +1,13 @@
+{
+    "source_directories": ["."],
+    "search_path": [
+        "C:\\Users\\Саша\\AppData\\Roaming\\Python\\Python314\\site-packages",
+        "C:\\Python314\\Lib\\site-packages"
+    ],
+    "exclude": [
+        "alembic/versions",
+        "__pycache__",
+        ".git"
+    ],
+    "python_version": "3.14"
+}
